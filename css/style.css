@@ -1,0 +1,68 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vh;
+  background-color: hsl(47, 88%, 63%);
+  font-family: "Figtree", sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  padding: 1.8em;
+  width: 400px;
+  border-radius: 20px;
+  box-shadow: 8px 8px 0px 2px #000;
+  background-color: hsl(0, 0%, 100%);
+}
+.card__img {
+  margin-bottom: 1.2em;
+}
+.card__img img {
+  width: 100%;
+}
+.card__graph {
+  padding: 0.3em 0.6em;
+  font-weight: 800;
+  background-color: hsl(47, 88%, 63%);
+}
+.card__data {
+  margin-top: 1.6em;
+}
+.card__heading {
+  margin: 0.6em 0;
+  font-size: 1.9rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.card__heading:active {
+  color: hsl(47, 88%, 63%);
+}
+.card__text {
+  font-size: 1rem;
+  color: hsl(0, 0%, 42%);
+  margin-bottom: 1.2em;
+}
+.card__persona {
+  display: flex;
+  align-items: center;
+}
+.card__persona--img {
+  width: 50px;
+  height: 50px;
+}
+.card__persona--img img {
+  width: 100%;
+}
+.card__persona--heading {
+  margin-left: 0.6em;
+  font-size: 1rem;
+  font-weight: 800;
+}/*# sourceMappingURL=style.css.map */
